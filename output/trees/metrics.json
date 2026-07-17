@@ -1,0 +1,24 @@
+{
+  "classification": {
+    "max_depth=1": {
+      "accuracy": 0.74
+    },
+    "max_depth=3": {
+      "accuracy": 0.66
+    },
+    "max_depth=6": {
+      "accuracy": 0.6
+    }
+  },
+  "regression": {
+    "max_depth=1": {
+      "mse": 15.485763487526247
+    },
+    "max_depth=3": {
+      "mse": 8.502935969824954
+    },
+    "max_depth=6": {
+      "mse": 10.23418312507041
+    }
+  }
+}

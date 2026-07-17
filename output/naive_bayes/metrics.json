@@ -1,0 +1,8 @@
+{
+  "GaussianNB": {
+    "accuracy": 1.0
+  },
+  "MultinomialNB": {
+    "accuracy": 0.64
+  }
+}

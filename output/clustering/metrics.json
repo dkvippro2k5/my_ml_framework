@@ -1,0 +1,15 @@
+{
+  "KMeans": {
+    "inertia": 1049.0955137862306
+  },
+  "DBSCAN": {
+    "n_clusters": 3,
+    "noise_ratio": 0.06
+  },
+  "GaussianMixture": {
+    "log_likelihood": -950.4777047816175
+  },
+  "HierarchicalClustering": {
+    "n_clusters": 3
+  }
+}

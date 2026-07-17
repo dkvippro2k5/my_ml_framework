@@ -1,0 +1,14 @@
+{
+  "DecisionTree (depth=3)": {
+    "accuracy": 0.85
+  },
+  "RandomForest (10 trees)": {
+    "accuracy": 0.83
+  },
+  "AdaBoost (30 stumps)": {
+    "accuracy": 0.9
+  },
+  "GradientBoostedTrees (30 rounds)": {
+    "accuracy": 0.87
+  }
+}
